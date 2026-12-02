@@ -4,7 +4,7 @@ Notable changes to QProgram QDAC, newest first. Each entry starts life as a news
 
 <!-- towncrier release notes start -->
 
-## 0.4.0 (2026-11-25)
+## 0.4.0 (2026-12-02)
 
 ### Changed
 
